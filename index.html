@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Radio Vivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📻 Radio Vivo</h1>
+        </header>
+
+        <main>
+            <!-- Reproductor de Radio -->
+            <section class="player-section">
+                <h2>Radio en Vivo</h2>
+                <div class="radio-player">
+                    <div class="radio-info">
+                        <div class="radio-station">Radio Vivo</div>
+                        <div class="radio-status" id="radioStatus">Detenido</div>
+                    </div>
+                    <audio id="radioPlayer" preload="none"></audio>
+                    <div class="controls">
+                        <button id="playRadioBtn" class="play-btn">
+                            <span class="play-icon">▶</span>
+                        </button>
+                        <div class="volume-control">
+                            <span>🔊</span>
+                            <input type="range" id="radioVolume" min="0" max="100" value="100">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reproductor de Video -->
+            <section class="player-section">
+                <h2>Video</h2>
+                <div class="video-player">
+                    <video id="videoPlayer" controls playsinline webkit-playsinline>
+                        Tu navegador no soporta video HTML5.
+                    </video>
+                    <div class="video-controls">
+                        <input type="text" id="videoUrl" placeholder="URL del video o embed de YouTube/Vimeo">
+                        <button id="loadVideoBtn" class="load-btn">Cargar Video</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
